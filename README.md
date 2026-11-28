@@ -620,6 +620,8 @@ You may obtain a copy of the License at
     http://www.apache.org/licenses/LICENSE-2.0
 
     Unless required by applicable law or agreed to in writing, software
+    **Файл:** `quansheng.k1.stock.firmware.v7.03.01.bin` (71 268 байт)
+**SHA-256:** `55EC0DAFFC5668BDB41DCC118475D7F6E23AD953D70F57A9BCA64A6202734BA0`
     distributed under the License is distributed on an "AS IS" BASIS,
     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
     See the License for the specific language governing permissions and
